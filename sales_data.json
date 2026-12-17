@@ -1,9 +1,385 @@
 {
-  "fetched_at": "2026-12-17T18:15:31.215518+00:00",
+  "fetched_at": "2026-12-17T18:30:26.213065+00:00",
   "from_date": "2025-05-01",
   "to_date": "2026-12-18",
-  "row_count": 2992,
+  "row_count": 2996,
   "rows": [
+    {
+      "industry": "Recreational",
+      "buyer_license": "MR283519",
+      "seller_license": "MT281556",
+      "product_id": 208121,
+      "product_name": "EXTREME X | 2000mg THC : 2000mg CBD | Body Rub",
+      "product_sku": "2000ExtremeX",
+      "product_category_id": 15,
+      "product_category": "Topicals & Wellness",
+      "product_category_name": "Topicals & Wellness",
+      "product_type_id": 75,
+      "product_type": "Salve",
+      "product_brand_id": 2500,
+      "product_brand": "Chill Medicated",
+      "product_brand_image": null,
+      "product_cultivar_id": null,
+      "product_cultivar": null,
+      "product_cultivar_type_id": null,
+      "product_cultivar_type": null,
+      "product_cbd_type": "THC",
+      "product_grow_environment": null,
+      "product_extraction_method": null,
+      "product_unit_size_and_measurement": "2.50 Ounce",
+      "product_listing_price": "$50.00",
+      "operation_id": 4547,
+      "operation": "Bodelle's - Chill Medicated",
+      "batch_name": "2000ExtremeX-1A40A030000B4DD000012397-051126",
+      "batch_cbd_potency": "1980.33Mg",
+      "batch_cost_of_goods": "$0.00",
+      "batch_location": null,
+      "batch_harvest_date": null,
+      "batch_harvest_date_raw": null,
+      "batch_best_by_date": "05/11/2027",
+      "batch_best_by_date_raw": "2027-05-11",
+      "batch_production_date": null,
+      "batch_production_date_raw": null,
+      "batch_test_date": null,
+      "batch_test_date_raw": null,
+      "batch_created_at": "05/14/2026",
+      "batch_created_at_raw": "2026-05-14 16:57:11",
+      "computed_sale_price": "$50.00",
+      "minimum_sales_price": "$0.00",
+      "total_cost_of_goods": "$0.00",
+      "true_cost": "$0.00",
+      "discounts": 0,
+      "surcharges": 0,
+      "additional_discounts": 0,
+      "tiered_surcharge": null,
+      "pricing_tier": null,
+      "line_total": "$250.00",
+      "line_total_raw": 25000,
+      "inventory_quantity": 5,
+      "order_quantity": 5,
+      "quantity": 5,
+      "quantity_raw": 5,
+      "inventory_unit_of_measurement": "Unit",
+      "order_unit_of_measurement": "Unit",
+      "units_per_package": 1,
+      "packages_per_case": 15,
+      "package_case": null,
+      "is_sample": "No",
+      "order_number": "Legacy-5494",
+      "order_status": "Draft order",
+      "payment_status": "Unpaid",
+      "order_date_utc": "12/17/2026",
+      "order_date_utc_raw": "2026-12-17",
+      "order_date_localized": "12/17/2026",
+      "order_date_localized_raw": "2026-12-17T00:00:00.000000Z",
+      "delivery_date": null,
+      "delivery_date_raw": null,
+      "due_date": null,
+      "due_date_raw": null,
+      "manifest_number": null,
+      "buyer_id": 245535,
+      "buyer_name": "JDM Cannabis",
+      "buyer_group": "DDM cannabis",
+      "buyer_shipping_name": "JDM Cannabis",
+      "buyer_address": "103 Uxbridge Rd",
+      "buyer_address_html": "103 Uxbridge Rd",
+      "buyer_city": "Mendon",
+      "buyer_state": "Massachusetts",
+      "buyer_zip": "01756",
+      "buyer_country": "US",
+      "sales_reps": "David Shaba",
+      "sales_reps_display": [
+        "David Shaba"
+      ],
+      "payment_dates": [],
+      "metrc_packages": null,
+      "notes": null,
+      "sample_tag": null,
+      "delivery_cost": 0,
+      "current_inventory": 140.0
+    },
+    {
+      "industry": "Recreational",
+      "buyer_license": "MR283519",
+      "seller_license": "MT281556",
+      "product_id": 328377,
+      "product_name": "SNOOZE | 500mg THC 250mg CBD 250mg CBN | Dreamberry Syrup",
+      "product_sku": "SNOOZE1000",
+      "product_category_id": 12,
+      "product_category": "Tinctures",
+      "product_category_name": "Tincture",
+      "product_type_id": 32,
+      "product_type": "Full Spectrum",
+      "product_brand_id": 2500,
+      "product_brand": "Chill Medicated",
+      "product_brand_image": null,
+      "product_cultivar_id": null,
+      "product_cultivar": null,
+      "product_cultivar_type_id": null,
+      "product_cultivar_type": null,
+      "product_cbd_type": "THC",
+      "product_grow_environment": null,
+      "product_extraction_method": null,
+      "product_unit_size_and_measurement": "4.00 US Fluid Ounce",
+      "product_listing_price": "$337.50",
+      "operation_id": 4547,
+      "operation": "Bodelle's - Chill Medicated",
+      "batch_name": "SNOOZE1000 - 122325",
+      "batch_cbd_potency": "466.90Mg",
+      "batch_cost_of_goods": "$0.00",
+      "batch_location": null,
+      "batch_harvest_date": null,
+      "batch_harvest_date_raw": null,
+      "batch_best_by_date": "12/23/2026",
+      "batch_best_by_date_raw": "2026-12-23",
+      "batch_production_date": "12/11/2025",
+      "batch_production_date_raw": "2025-12-11",
+      "batch_test_date": null,
+      "batch_test_date_raw": null,
+      "batch_created_at": "01/13/2026",
+      "batch_created_at_raw": "2026-01-13 16:13:23",
+      "computed_sale_price": "$300.00",
+      "minimum_sales_price": "$0.00",
+      "total_cost_of_goods": "$0.00",
+      "true_cost": "$0.00",
+      "discounts": 0,
+      "surcharges": 0,
+      "additional_discounts": 0,
+      "tiered_surcharge": null,
+      "pricing_tier": null,
+      "line_total": "$300.00",
+      "line_total_raw": 30000,
+      "inventory_quantity": 15,
+      "order_quantity": 1,
+      "quantity": 1,
+      "quantity_raw": 1,
+      "inventory_unit_of_measurement": "Unit",
+      "order_unit_of_measurement": "Case",
+      "units_per_package": 0,
+      "packages_per_case": 15,
+      "package_case": null,
+      "is_sample": "No",
+      "order_number": "Legacy-5494",
+      "order_status": "Draft order",
+      "payment_status": "Unpaid",
+      "order_date_utc": "12/17/2026",
+      "order_date_utc_raw": "2026-12-17",
+      "order_date_localized": "12/17/2026",
+      "order_date_localized_raw": "2026-12-17T00:00:00.000000Z",
+      "delivery_date": null,
+      "delivery_date_raw": null,
+      "due_date": null,
+      "due_date_raw": null,
+      "manifest_number": null,
+      "buyer_id": 245535,
+      "buyer_name": "JDM Cannabis",
+      "buyer_group": "DDM cannabis",
+      "buyer_shipping_name": "JDM Cannabis",
+      "buyer_address": "103 Uxbridge Rd",
+      "buyer_address_html": "103 Uxbridge Rd",
+      "buyer_city": "Mendon",
+      "buyer_state": "Massachusetts",
+      "buyer_zip": "01756",
+      "buyer_country": "US",
+      "sales_reps": "David Shaba",
+      "sales_reps_display": [
+        "David Shaba"
+      ],
+      "payment_dates": [],
+      "metrc_packages": null,
+      "notes": null,
+      "sample_tag": null,
+      "delivery_cost": 0,
+      "current_inventory": 238.0
+    },
+    {
+      "industry": "Recreational",
+      "buyer_license": "MR283519",
+      "seller_license": "MT281556",
+      "product_id": 430490,
+      "product_name": "500mg THC | Island Twist Syrup",
+      "product_sku": "500islandtwist",
+      "product_category_id": 12,
+      "product_category": "Tinctures",
+      "product_category_name": "Tincture",
+      "product_type_id": 32,
+      "product_type": "Full Spectrum",
+      "product_brand_id": 2500,
+      "product_brand": "Chill Medicated",
+      "product_brand_image": null,
+      "product_cultivar_id": null,
+      "product_cultivar": null,
+      "product_cultivar_type_id": null,
+      "product_cultivar_type": null,
+      "product_cbd_type": "THC",
+      "product_grow_environment": null,
+      "product_extraction_method": null,
+      "product_unit_size_and_measurement": "4.00 US Fluid Ounce",
+      "product_listing_price": "$262.50",
+      "operation_id": 4547,
+      "operation": "Bodelle's - Chill Medicated",
+      "batch_name": "Chill_IT500_05 -1A40A030000B4DD000016005-082126",
+      "batch_cbd_potency": "527.28Mg",
+      "batch_cost_of_goods": "$0.00",
+      "batch_location": null,
+      "batch_harvest_date": null,
+      "batch_harvest_date_raw": null,
+      "batch_best_by_date": "08/26/2027",
+      "batch_best_by_date_raw": "2027-08-26",
+      "batch_production_date": "08/21/2026",
+      "batch_production_date_raw": "2026-08-21",
+      "batch_test_date": null,
+      "batch_test_date_raw": null,
+      "batch_created_at": "08/31/2026",
+      "batch_created_at_raw": "2026-08-31 16:33:08",
+      "computed_sale_price": "$225.00",
+      "minimum_sales_price": "$0.00",
+      "total_cost_of_goods": "$0.00",
+      "true_cost": "$0.00",
+      "discounts": 0,
+      "surcharges": 0,
+      "additional_discounts": 0,
+      "tiered_surcharge": null,
+      "pricing_tier": null,
+      "line_total": "$225.00",
+      "line_total_raw": 22500,
+      "inventory_quantity": 15,
+      "order_quantity": 1,
+      "quantity": 1,
+      "quantity_raw": 1,
+      "inventory_unit_of_measurement": "Unit",
+      "order_unit_of_measurement": "Case",
+      "units_per_package": 0,
+      "packages_per_case": 15,
+      "package_case": null,
+      "is_sample": "No",
+      "order_number": "Legacy-5494",
+      "order_status": "Draft order",
+      "payment_status": "Unpaid",
+      "order_date_utc": "12/17/2026",
+      "order_date_utc_raw": "2026-12-17",
+      "order_date_localized": "12/17/2026",
+      "order_date_localized_raw": "2026-12-17T00:00:00.000000Z",
+      "delivery_date": null,
+      "delivery_date_raw": null,
+      "due_date": null,
+      "due_date_raw": null,
+      "manifest_number": null,
+      "buyer_id": 245535,
+      "buyer_name": "JDM Cannabis",
+      "buyer_group": "DDM cannabis",
+      "buyer_shipping_name": "JDM Cannabis",
+      "buyer_address": "103 Uxbridge Rd",
+      "buyer_address_html": "103 Uxbridge Rd",
+      "buyer_city": "Mendon",
+      "buyer_state": "Massachusetts",
+      "buyer_zip": "01756",
+      "buyer_country": "US",
+      "sales_reps": "David Shaba",
+      "sales_reps_display": [
+        "David Shaba"
+      ],
+      "payment_dates": [],
+      "metrc_packages": null,
+      "notes": "1A40A030000B4DD000016005",
+      "sample_tag": null,
+      "delivery_cost": 0,
+      "current_inventory": 400.0
+    },
+    {
+      "industry": "Recreational",
+      "buyer_license": "MR283519",
+      "seller_license": "MT281556",
+      "product_id": 208102,
+      "product_name": "500mg THC | Cranberry Syrup",
+      "product_sku": "500cranberry",
+      "product_category_id": 12,
+      "product_category": "Tinctures",
+      "product_category_name": "Tincture",
+      "product_type_id": 32,
+      "product_type": "Full Spectrum",
+      "product_brand_id": 2500,
+      "product_brand": "Chill Medicated",
+      "product_brand_image": null,
+      "product_cultivar_id": null,
+      "product_cultivar": null,
+      "product_cultivar_type_id": null,
+      "product_cultivar_type": null,
+      "product_cbd_type": "THC",
+      "product_grow_environment": null,
+      "product_extraction_method": null,
+      "product_unit_size_and_measurement": "4.00 US Fluid Ounce",
+      "product_listing_price": "$262.50",
+      "operation_id": 4547,
+      "operation": "Bodelle's - Chill Medicated",
+      "batch_name": "500cranberry-1A40A030000B4DD000012364 - 060526",
+      "batch_cbd_potency": "506.70Mg",
+      "batch_cost_of_goods": "$0.00",
+      "batch_location": null,
+      "batch_harvest_date": null,
+      "batch_harvest_date_raw": null,
+      "batch_best_by_date": "06/05/2027",
+      "batch_best_by_date_raw": "2027-06-05",
+      "batch_production_date": null,
+      "batch_production_date_raw": null,
+      "batch_test_date": null,
+      "batch_test_date_raw": null,
+      "batch_created_at": "07/02/2026",
+      "batch_created_at_raw": "2026-07-02 19:41:40",
+      "computed_sale_price": "$225.00",
+      "minimum_sales_price": "$0.00",
+      "total_cost_of_goods": "$0.00",
+      "true_cost": "$0.00",
+      "discounts": 0,
+      "surcharges": 0,
+      "additional_discounts": 0,
+      "tiered_surcharge": null,
+      "pricing_tier": null,
+      "line_total": "$225.00",
+      "line_total_raw": 22500,
+      "inventory_quantity": 15,
+      "order_quantity": 1,
+      "quantity": 1,
+      "quantity_raw": 1,
+      "inventory_unit_of_measurement": "Unit",
+      "order_unit_of_measurement": "Case",
+      "units_per_package": 0,
+      "packages_per_case": 15,
+      "package_case": null,
+      "is_sample": "No",
+      "order_number": "Legacy-5494",
+      "order_status": "Draft order",
+      "payment_status": "Unpaid",
+      "order_date_utc": "12/17/2026",
+      "order_date_utc_raw": "2026-12-17",
+      "order_date_localized": "12/17/2026",
+      "order_date_localized_raw": "2026-12-17T00:00:00.000000Z",
+      "delivery_date": null,
+      "delivery_date_raw": null,
+      "due_date": null,
+      "due_date_raw": null,
+      "manifest_number": null,
+      "buyer_id": 245535,
+      "buyer_name": "JDM Cannabis",
+      "buyer_group": "DDM cannabis",
+      "buyer_shipping_name": "JDM Cannabis",
+      "buyer_address": "103 Uxbridge Rd",
+      "buyer_address_html": "103 Uxbridge Rd",
+      "buyer_city": "Mendon",
+      "buyer_state": "Massachusetts",
+      "buyer_zip": "01756",
+      "buyer_country": "US",
+      "sales_reps": "David Shaba",
+      "sales_reps_display": [
+        "David Shaba"
+      ],
+      "payment_dates": [],
+      "metrc_packages": null,
+      "notes": null,
+      "sample_tag": null,
+      "delivery_cost": 0,
+      "current_inventory": 150.0
+    },
     {
       "industry": "Recreational",
       "buyer_license": "MR281981",
@@ -44,7 +420,7 @@
       "batch_test_date_raw": null,
       "batch_created_at": "08/31/2026",
       "batch_created_at_raw": "2026-08-31 16:52:56",
-      "computed_sale_price": "$450.00",
+      "computed_sale_price": "$405.00",
       "minimum_sales_price": "$0.00",
       "total_cost_of_goods": "$0.00",
       "true_cost": "$0.00",
@@ -53,8 +429,8 @@
       "additional_discounts": 0,
       "tiered_surcharge": null,
       "pricing_tier": null,
-      "line_total": "$450.00",
-      "line_total_raw": 45000,
+      "line_total": "$405.00",
+      "line_total_raw": 40500,
       "inventory_quantity": 15,
       "order_quantity": 1,
       "quantity": 1,
@@ -138,7 +514,7 @@
       "batch_test_date_raw": null,
       "batch_created_at": "08/31/2026",
       "batch_created_at_raw": "2026-08-31 17:00:09",
-      "computed_sale_price": "$450.00",
+      "computed_sale_price": "$405.00",
       "minimum_sales_price": "$0.00",
       "total_cost_of_goods": "$0.00",
       "true_cost": "$0.00",
@@ -147,8 +523,8 @@
       "additional_discounts": 0,
       "tiered_surcharge": null,
       "pricing_tier": null,
-      "line_total": "$450.00",
-      "line_total_raw": 45000,
+      "line_total": "$405.00",
+      "line_total_raw": 40500,
       "inventory_quantity": 15,
       "order_quantity": 1,
       "quantity": 1,
@@ -232,7 +608,7 @@
       "batch_test_date_raw": null,
       "batch_created_at": "08/31/2026",
       "batch_created_at_raw": "2026-08-31 16:54:56",
-      "computed_sale_price": "$450.00",
+      "computed_sale_price": "$405.00",
       "minimum_sales_price": "$0.00",
       "total_cost_of_goods": "$0.00",
       "true_cost": "$0.00",
@@ -241,8 +617,8 @@
       "additional_discounts": 0,
       "tiered_surcharge": null,
       "pricing_tier": null,
-      "line_total": "$450.00",
-      "line_total_raw": 45000,
+      "line_total": "$405.00",
+      "line_total_raw": 40500,
       "inventory_quantity": 15,
       "order_quantity": 1,
       "quantity": 1,
@@ -420,7 +796,7 @@
       "batch_test_date_raw": null,
       "batch_created_at": "07/02/2026",
       "batch_created_at_raw": "2026-07-02 19:41:40",
-      "computed_sale_price": "$262.50",
+      "computed_sale_price": "$225.00",
       "minimum_sales_price": "$0.00",
       "total_cost_of_goods": "$0.00",
       "true_cost": "$0.00",
@@ -429,8 +805,8 @@
       "additional_discounts": 0,
       "tiered_surcharge": null,
       "pricing_tier": null,
-      "line_total": "$262.50",
-      "line_total_raw": 26250,
+      "line_total": "$225.00",
+      "line_total_raw": 22500,
       "inventory_quantity": 15,
       "order_quantity": 1,
       "quantity": 1,
@@ -472,7 +848,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -514,7 +890,7 @@
       "batch_test_date_raw": null,
       "batch_created_at": "08/31/2026",
       "batch_created_at_raw": "2026-08-31 16:44:34",
-      "computed_sale_price": "$262.50",
+      "computed_sale_price": "$225.00",
       "minimum_sales_price": "$0.00",
       "total_cost_of_goods": "$0.00",
       "true_cost": "$0.00",
@@ -523,8 +899,8 @@
       "additional_discounts": 0,
       "tiered_surcharge": null,
       "pricing_tier": null,
-      "line_total": "$262.50",
-      "line_total_raw": 26250,
+      "line_total": "$225.00",
+      "line_total_raw": 22500,
       "inventory_quantity": 15,
       "order_quantity": 1,
       "quantity": 1,
@@ -608,7 +984,7 @@
       "batch_test_date_raw": null,
       "batch_created_at": "08/31/2026",
       "batch_created_at_raw": "2026-08-31 16:26:42",
-      "computed_sale_price": "$262.50",
+      "computed_sale_price": "$225.00",
       "minimum_sales_price": "$0.00",
       "total_cost_of_goods": "$0.00",
       "true_cost": "$0.00",
@@ -617,8 +993,8 @@
       "additional_discounts": 0,
       "tiered_surcharge": null,
       "pricing_tier": null,
-      "line_total": "$262.50",
-      "line_total_raw": 26250,
+      "line_total": "$225.00",
+      "line_total_raw": 22500,
       "inventory_quantity": 15,
       "order_quantity": 1,
       "quantity": 1,
@@ -754,7 +1130,7 @@
       "notes": "1A40A030000B4DD000021312",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -796,7 +1172,7 @@
       "batch_test_date_raw": null,
       "batch_created_at": "08/31/2026",
       "batch_created_at_raw": "2026-08-31 16:38:54",
-      "computed_sale_price": "$262.50",
+      "computed_sale_price": "$225.00",
       "minimum_sales_price": "$0.00",
       "total_cost_of_goods": "$0.00",
       "true_cost": "$0.00",
@@ -805,8 +1181,8 @@
       "additional_discounts": 0,
       "tiered_surcharge": null,
       "pricing_tier": null,
-      "line_total": "$262.50",
-      "line_total_raw": 26250,
+      "line_total": "$225.00",
+      "line_total_raw": 22500,
       "inventory_quantity": 15,
       "order_quantity": 1,
       "quantity": 1,
@@ -912,7 +1288,7 @@
       "package_case": null,
       "is_sample": "No",
       "order_number": "Legacy-5489",
-      "order_status": "Draft order",
+      "order_status": "Order approved",
       "payment_status": "Unpaid",
       "order_date_utc": "12/16/2026",
       "order_date_utc_raw": "2026-12-16",
@@ -1007,7 +1383,7 @@
       "package_case": null,
       "is_sample": "No",
       "order_number": "Legacy-5489",
-      "order_status": "Draft order",
+      "order_status": "Order approved",
       "payment_status": "Unpaid",
       "order_date_utc": "12/16/2026",
       "order_date_utc_raw": "2026-12-16",
@@ -1102,7 +1478,7 @@
       "package_case": null,
       "is_sample": "No",
       "order_number": "Legacy-5489",
-      "order_status": "Draft order",
+      "order_status": "Order approved",
       "payment_status": "Unpaid",
       "order_date_utc": "12/16/2026",
       "order_date_utc_raw": "2026-12-16",
@@ -1197,7 +1573,7 @@
       "package_case": null,
       "is_sample": "No",
       "order_number": "Legacy-5489",
-      "order_status": "Draft order",
+      "order_status": "Order approved",
       "payment_status": "Unpaid",
       "order_date_utc": "12/16/2026",
       "order_date_utc_raw": "2026-12-16",
@@ -1292,7 +1668,7 @@
       "package_case": null,
       "is_sample": "No",
       "order_number": "Legacy-5489",
-      "order_status": "Draft order",
+      "order_status": "Order approved",
       "payment_status": "Unpaid",
       "order_date_utc": "12/16/2026",
       "order_date_utc_raw": "2026-12-16",
@@ -2349,7 +2725,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -2726,7 +3102,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -4037,7 +4413,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -4689,7 +5065,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -5067,7 +5443,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -5257,7 +5633,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -5352,7 +5728,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -5636,7 +6012,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -5918,7 +6294,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -6388,7 +6764,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -7234,7 +7610,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -7986,7 +8362,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -9869,7 +10245,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -9963,7 +10339,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -10245,7 +10621,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -10719,7 +11095,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -11005,7 +11381,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -11191,7 +11567,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -11837,7 +12213,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -12505,7 +12881,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -13081,7 +13457,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -14217,7 +14593,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -14969,7 +15345,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -15157,7 +15533,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -15721,7 +16097,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -16097,7 +16473,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -16755,7 +17131,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -17413,7 +17789,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -18823,7 +19199,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -19199,7 +19575,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -19955,7 +20331,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -20339,7 +20715,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -20531,7 +20907,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -21107,7 +21483,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -21683,7 +22059,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -21971,7 +22347,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -22259,7 +22635,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -23027,7 +23403,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -24083,7 +24459,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -24371,7 +24747,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -25123,7 +25499,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -25781,7 +26157,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -26537,7 +26913,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -27581,7 +27957,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -28049,7 +28425,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -28605,7 +28981,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -28797,7 +29173,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -29373,7 +29749,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -29565,7 +29941,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -29853,7 +30229,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -30045,7 +30421,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -30237,7 +30613,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -30333,7 +30709,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -30525,7 +30901,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -30811,7 +31187,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -30999,7 +31375,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -31187,7 +31563,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -32221,7 +32597,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -32409,7 +32785,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -33069,7 +33445,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -33549,7 +33925,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -33645,7 +34021,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -34411,7 +34787,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -34693,7 +35069,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -35351,7 +35727,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -35633,7 +36009,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -36573,7 +36949,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -36667,7 +37043,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -37137,7 +37513,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -37419,7 +37795,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -37513,7 +37889,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -38641,7 +39017,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -38923,7 +39299,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -39487,7 +39863,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -39675,7 +40051,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -40245,7 +40621,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -40437,7 +40813,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -40531,7 +40907,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -40813,7 +41189,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -41575,7 +41951,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -42151,7 +42527,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -42535,7 +42911,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -42919,7 +43295,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -43687,7 +44063,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -44364,7 +44740,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -44461,7 +44837,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -45233,7 +45609,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -45425,7 +45801,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -45905,7 +46281,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -46290,7 +46666,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -46674,7 +47050,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -46962,7 +47338,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -47346,7 +47722,7 @@
       "notes": "1A40A030000B4DD000016005",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 415.0
+      "current_inventory": 400.0
     },
     {
       "industry": "Recreational",
@@ -47634,7 +48010,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -47826,7 +48202,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -48594,7 +48970,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -48978,7 +49354,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -50130,7 +50506,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -50322,7 +50698,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -50610,7 +50986,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -50994,7 +51370,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -52142,7 +52518,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -52330,7 +52706,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -52997,7 +53373,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -53672,7 +54048,7 @@
       "notes": "1A40A030000B4DD000016016",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -54814,7 +55190,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -55582,7 +55958,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -56344,7 +56720,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -56438,7 +56814,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -56632,7 +57008,7 @@
       "notes": "1A40A030000B4DD000016019",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -57602,7 +57978,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -57793,7 +58169,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -58263,7 +58639,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -58639,7 +59015,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -58929,7 +59305,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -59883,7 +60259,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -61518,7 +61894,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -62478,7 +62854,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -62958,7 +63334,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -63342,7 +63718,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -64691,7 +65067,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -65915,7 +66291,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -67159,7 +67535,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -67443,7 +67819,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -67725,7 +68101,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -68398,7 +68774,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -68592,7 +68968,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -68980,7 +69356,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -69368,7 +69744,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -70325,7 +70701,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -70805,7 +71181,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -71861,7 +72237,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -72053,7 +72429,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -73575,7 +73951,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -73959,7 +74335,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -74918,7 +75294,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -76070,7 +76446,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -76648,7 +77024,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -77706,7 +78082,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -78090,7 +78466,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -78474,7 +78850,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -80276,7 +80652,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -80948,7 +81324,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -81523,7 +81899,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -81715,7 +82091,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -81811,7 +82187,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -82579,7 +82955,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -82963,7 +83339,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -84021,7 +84397,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -84501,7 +84877,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -85176,7 +85552,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -86238,7 +86614,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -86622,7 +86998,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -89600,7 +89976,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -90082,7 +90458,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -91234,7 +91610,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -91428,7 +91804,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -92301,7 +92677,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -93076,7 +93452,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -93747,7 +94123,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -93939,7 +94315,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -94610,7 +94986,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -94706,7 +95082,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -94898,7 +95274,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -98150,7 +98526,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -99578,7 +99954,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -100925,7 +101301,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -101603,7 +101979,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -101699,7 +102075,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -102371,7 +102747,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -103043,7 +103419,7 @@
       "notes": "1A40A030000B4DD000009844",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -104005,7 +104381,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -104296,7 +104672,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -105640,7 +106016,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -106024,7 +106400,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -106504,7 +106880,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -109104,7 +109480,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -109578,7 +109954,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -111116,7 +111492,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -112657,7 +113033,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -113233,7 +113609,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -113329,7 +113705,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -113809,7 +114185,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -114767,7 +115143,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -116418,7 +116794,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -116610,7 +116986,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -117385,7 +117761,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -118834,7 +119210,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -119703,7 +120079,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -120183,7 +120559,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -122879,7 +123255,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -123454,7 +123830,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -124029,7 +124405,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -124700,7 +125076,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -124892,7 +125268,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -125564,7 +125940,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -126139,7 +126515,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -126523,7 +126899,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -127099,7 +127475,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -129134,7 +129510,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -129521,7 +129897,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -130963,7 +131339,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -132887,7 +133263,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -133271,7 +133647,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -134519,7 +134895,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -135958,7 +136334,7 @@
       "notes": "1A40A030000B4DD000009850",
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -137503,7 +137879,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -137600,7 +137976,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -137891,7 +138267,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -138859,7 +139235,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -139243,7 +139619,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -139819,7 +140195,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -140299,7 +140675,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -141745,7 +142121,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -142129,7 +142505,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -144152,7 +144528,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -144443,7 +144819,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -144828,7 +145204,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -147698,7 +148074,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -149044,7 +149420,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -150490,7 +150866,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -151550,7 +151926,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -151934,7 +152310,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -152030,7 +152406,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -152318,7 +152694,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -153181,7 +153557,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -153373,7 +153749,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -154429,7 +154805,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -154621,7 +154997,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -155485,7 +155861,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -155677,7 +156053,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -155965,7 +156341,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -156348,7 +156724,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -156731,7 +157107,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -157018,7 +157394,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -158283,7 +158659,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -159351,7 +159727,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -160709,7 +161085,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -161872,7 +162248,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -162357,7 +162733,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -162648,7 +163024,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -163610,7 +163986,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -166604,7 +166980,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -167856,7 +168232,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -168918,7 +169294,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -169110,7 +169486,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -170174,7 +170550,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -170562,7 +170938,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -171142,7 +171518,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -171336,7 +171712,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -171723,7 +172099,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -172299,7 +172675,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -172875,7 +173251,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -173934,7 +174310,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -174318,7 +174694,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -174803,7 +175179,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -176232,7 +176608,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -177287,7 +177663,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -178055,7 +178431,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -179207,7 +179583,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -179303,7 +179679,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -179687,7 +180063,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -179974,7 +180350,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -180166,7 +180542,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -181126,7 +181502,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -181605,7 +181981,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -182565,7 +182941,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -182661,7 +183037,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -182853,7 +183229,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -183237,7 +183613,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -184204,7 +184580,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -184778,7 +185154,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -185545,7 +185921,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -185739,7 +186115,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -186896,7 +187272,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -187184,7 +187560,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -187567,7 +187943,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -187951,7 +188327,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -188335,7 +188711,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -189390,7 +189766,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -189774,7 +190150,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -190256,7 +190632,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -190452,7 +190828,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -191032,7 +191408,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -191128,7 +191504,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -191416,7 +191792,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -191704,7 +192080,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -192664,7 +193040,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -192760,7 +193136,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -193240,7 +193616,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -193528,7 +193904,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -193816,7 +194192,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -194871,7 +195247,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -195159,7 +195535,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -195831,7 +196207,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -196214,7 +196590,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -196406,7 +196782,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -197174,7 +197550,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -197942,7 +198318,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 253.0
+      "current_inventory": 238.0
     },
     {
       "industry": "Recreational",
@@ -198326,7 +198702,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -200553,7 +200929,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -201906,7 +202282,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -203253,7 +203629,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -204116,7 +204492,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -204885,7 +205261,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -205367,7 +205743,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -206423,7 +206799,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -207383,7 +207759,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -208246,7 +208622,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -210167,7 +210543,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -211419,7 +211795,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -211613,7 +211989,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -214420,7 +214796,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -215771,7 +216147,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -215965,7 +216341,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -216831,7 +217207,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -217311,7 +217687,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -217982,7 +218358,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -218270,7 +218646,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -218846,7 +219222,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -220191,7 +220567,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -221340,7 +221716,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -222682,7 +223058,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -223449,7 +223825,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -224313,7 +224689,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -226231,7 +226607,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -227287,7 +227663,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -233970,7 +234346,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -234353,7 +234729,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -234449,7 +234825,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -234928,7 +235304,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -236656,7 +237032,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -239635,7 +240011,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -240023,7 +240399,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -243493,7 +243869,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -243876,7 +244252,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -245123,7 +245499,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -245219,7 +245595,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -246082,7 +246458,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -246761,7 +247137,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -248781,7 +249157,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -249740,7 +250116,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -251658,7 +252034,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -252521,7 +252897,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -253671,7 +254047,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -254055,7 +254431,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -255110,7 +255486,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -255301,7 +255677,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -259070,7 +259446,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -259933,7 +260309,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -260700,7 +261076,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -261751,7 +262127,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -262614,7 +262990,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -263001,7 +263377,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -264063,7 +264439,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -264933,7 +265309,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -266367,7 +266743,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -267130,7 +267506,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -268089,7 +268465,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -268377,7 +268753,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -269716,7 +270092,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -270767,7 +271143,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -271726,7 +272102,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -273068,7 +273444,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -273164,7 +273540,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -273835,7 +274211,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -274219,7 +274595,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -276041,7 +276417,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -277478,7 +277854,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -279109,7 +279485,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 165.0
+      "current_inventory": 150.0
     },
     {
       "industry": "Recreational",
@@ -279397,7 +279773,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -281410,7 +281786,7 @@
       "notes": null,
       "sample_tag": null,
       "delivery_cost": 0,
-      "current_inventory": 145.0
+      "current_inventory": 140.0
     },
     {
       "industry": "Recreational",
@@ -286812,7 +287188,7 @@
       "name": "SNOOZE | 500mg THC 250mg CBD 250mg CBN | Dreamberry Syrup",
       "sku": "SNOOZE1000",
       "line": "Tinctures",
-      "qty": 253.0,
+      "qty": 238.0,
       "listed": true,
       "batches": 3
     },
@@ -286844,9 +287220,9 @@
       "name": "EXTREME X | 2000mg THC : 2000mg CBD | Body Rub",
       "sku": "2000ExtremeX",
       "line": "Topicals & Wellness",
-      "qty": 145.0,
+      "qty": 140.0,
       "listed": true,
-      "batches": 2
+      "batches": 1
     },
     {
       "name": "500mg THC | ZERO SUGAR | Watermelon Syrup",
@@ -286908,7 +287284,7 @@
       "name": "500mg THC | Island Twist Syrup",
       "sku": "500islandtwist",
       "line": "Tinctures",
-      "qty": 415.0,
+      "qty": 400.0,
       "listed": true,
       "batches": 1
     },
@@ -286924,7 +287300,7 @@
       "name": "500mg THC | Cranberry Syrup",
       "sku": "500cranberry",
       "line": "Tinctures",
-      "qty": 165.0,
+      "qty": 150.0,
       "listed": true,
       "batches": 1
     },
