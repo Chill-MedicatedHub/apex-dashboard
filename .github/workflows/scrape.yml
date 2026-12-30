@@ -39,6 +39,8 @@ jobs:
           CHILL_INGEST_KEY: ${{ secrets.CHILL_INGEST_KEY }}
           CHILL_MARKET: 'MA'
           APEX_COOKIE: ${{ secrets.APEX_COOKIE }}
+	  APEX_EMAIL: ${{ secrets.APEX_EMAIL }}
+          APEX_PASSWORD: ${{ secrets.APEX_PASSWORD }}
           APEX_USER_ID: ${{ secrets.APEX_USER_ID }}
           APEX_COMPANY_ID: ${{ secrets.APEX_COMPANY_ID }}
           APEX_ROW_LIMIT: '50000'

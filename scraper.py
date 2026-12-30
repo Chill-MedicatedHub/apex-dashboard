@@ -87,6 +87,14 @@ def push_to_chill(payload, market=None, source="apex"):
 # ----------------------------------------------------------------------------
 load_dotenv()
 
+# Sign in to Apex with APEX_EMAIL / APEX_PASSWORD (if set) and use that fresh
+# session for this run. Falls back to the APEX_COOKIE secret. See apex_login.py.
+try:
+    import apex_login
+    apex_login.apply()
+except ImportError:
+    pass
+
 # Endpoint discovered from the Apex web app's network traffic
 API_URL = "https://app.apextrading.com/b-api/reporting/run-all-product-sales-report"
 
